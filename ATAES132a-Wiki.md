@@ -2,7 +2,7 @@ This wiki is for the SAMD21 xplained pro and Microchips ATAES132a Crypto EEPROM.
 
 ![Menu](https://i.imgur.com/RPGU3gD.png)
 
-## Project Setup in AS7
+## Project Setup in AS7 (in work)
 
 For this Project, you will need to be familiar with Atmel's (MicroChips) Atmel Studio 7 and ASF. 
 
@@ -31,8 +31,8 @@ sercom_usart_config.c
 
 9. The last step is to remove file from the libtomcrypt lib. 
 
-10. Example the lib tomcryptllib.src folder
+10. Example the libtomcrypt/src folder
 
-11. Remove any files and folders you dont see here
+11. Remove any files and folders you don't see here, but right clicking on the item in the solution explorer and click remove.
 
 ![libtomcrypt folder](https://i.imgur.com/w47PhrZ.png)

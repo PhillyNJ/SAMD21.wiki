@@ -2,7 +2,7 @@ This wiki is for the SAMD21 xplained pro and Microchips ATAES132a Crypto EEPROM.
 
 ![Menu](https://i.imgur.com/RPGU3gD.png)
 
-## Project Setup in AS7 (in work)
+## Project Setup in AS7 
 
 For this Project, you will need to be familiar with Atmel's (MicroChips) Atmel Studio 7 and ASF. 
 

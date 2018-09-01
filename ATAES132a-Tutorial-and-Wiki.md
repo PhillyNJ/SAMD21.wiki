@@ -40,8 +40,8 @@ sercom_usart_config.c
 12. Remove the following files (do not pertinently delete them!)
 ![](https://imgur.com/mYIY1UC.png)
 13. Remove the following file (do not pertinently delete it!
-[Delete the aes_tab.c](https://imgur.com/mYIY1UC)!)
+[Delete the aes_tab.c](https://imgur.com/mYIY1UC.png)!)
 14. Remove the following files (do not pertinently delete them!)
-![](https://imgur.com/koBObEP)
+![](https://imgur.com/koBObEP.png)
 15. Remove the following files (do not pertinently delete them!)
-![](https://imgur.com/L3foARK)
+![](https://imgur.com/L3foARK.png)

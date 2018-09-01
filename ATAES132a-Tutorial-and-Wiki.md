@@ -49,7 +49,8 @@ sercom_usart_config.c
 ![](https://imgur.com/z9w7xjv.png)
 17. Test it.
 
-```#include <asf.h>
+```
+#include <asf.h>
 #include "tomcrypt.h"
 int ret = 0;
 int main (void)

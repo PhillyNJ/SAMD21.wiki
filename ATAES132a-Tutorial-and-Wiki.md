@@ -29,10 +29,19 @@ sercom_usart_config.c
 
 ![Structure](https://i.imgur.com/0NNTTXP.png)
 
-9. The last step is to remove file from the libtomcrypt lib. 
+9. The last step is to remove files from the libtomcrypt lib. 
 
-10. Example the libtomcrypt/src folder
+10. Expand the libtomcrypt/src/ciphers folder
 
-11. Remove any files and folders you don't see here, but right clicking on the item in the solution explorer and click remove.
+11. Remove the highlighted files by selecting them and click delete, then remove (do not pertinently delete them!)
 
-![libtomcrypt folder](https://i.imgur.com/w47PhrZ.png)
+![libtomcrypt folder](https://i.imgur.com/itDpiZ5.png)
+
+12. Remove the following files (do not pertinently delete them!)
+![](https://imgur.com/mYIY1UC.png)
+13. Remove the following file (do not pertinently delete it!
+[Delete the aes_tab.c](https://imgur.com/mYIY1UC)!)
+14. Remove the following files (do not pertinently delete them!)
+![](https://imgur.com/koBObEP)
+15. Remove the following files (do not pertinently delete them!)
+![](https://imgur.com/L3foARK)

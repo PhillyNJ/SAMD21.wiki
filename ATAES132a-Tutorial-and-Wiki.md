@@ -50,14 +50,24 @@ sercom_usart_config.c
 17. Test it.
 
 #include <asf.h>
+
 #include "tomcrypt.h"
+
 int ret = 0;
+
 int main (void)
+
 {
+
    system_init();
+
    ret = register_cipher(&aes_desc);
 	
    if (ret != 0){
+
       // handle her
+
    }
+
 }
+

@@ -49,15 +49,16 @@ sercom_usart_config.c
 ![](https://imgur.com/z9w7xjv.png)
 17. Test it.
 
-`#include <asf.h>`
-`#include "tomcrypt.h"`
-`int ret = 0;`
-`int main (void)`
-`{`
-   `system_init();`
-   `ret = register_cipher(&aes_desc);`
+`#include <asf.h>
+#include "tomcrypt.h"
+int ret = 0;
+int main (void)
+{
+   system_init();
+   ret = register_cipher(&aes_desc);
 	
-   `if (ret != 0){`
-      `// handle her`
-   `}`
-`}`
+   if (ret != 0){
+      // handle her
+   }
+}
+`

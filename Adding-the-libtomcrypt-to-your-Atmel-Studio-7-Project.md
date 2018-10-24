@@ -1,6 +1,4 @@
-This wiki is for the SAMD21 xplained pro and Microchips ATAES132a Crypto EEPROM. I created the ATAES132 library and Example project to be easy to use and understand.
-
-![Menu](https://i.imgur.com/RPGU3gD.png)
+This wiki is to show you how to add the libtomcrypt to your Atmel Studio 7 Project
 
 ## Project Setup in AS7 
 
